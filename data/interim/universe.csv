@@ -24,7 +24,7 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 802257,MITI,"Mitesco, Inc.",7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 804753,,CERNER Corp,7373,Systems integration,Large accelerated filer,False
 814549,,EBIX INC,7373,Systems integration,Accelerated filer,False
-819926,SEII,SHARING ECONOMY INTERNATIONAL INC.,7373,Systems integration,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
+819926,SEII,SHARING ECONOMY INTERNATIONAL INC.,7373,Systems integration,Non-accelerated filer<br>Smaller reporting company,False
 836690,IA,INNOVATIVE SOLUTIONS & SUPPORT INC,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 855612,,ZIX CORP,7374,Data processing & managed services,Accelerated filer,False
 869531,,Advantego Corp,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company,False
@@ -149,6 +149,7 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1462223,NIXX,"Nixxy, Inc.",7371,IT consulting & application services,<br>Emerging growth company,False
 1463172,,"Zendesk, Inc.",7374,Data processing & managed services,Large accelerated filer,False
 1467373,ACN,Accenture plc,7389,Systems integration,Large accelerated filer,True
+1473334,XMAX,XMax Inc.,7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 1475115,,"Eventbrite, Inc.",7370,IT consulting & application services,Accelerated filer,False
 1477960,LMED,LataMed AI Corp.,7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1482554,HFUS,"Hartford Creative Group, Inc.",7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company,False
@@ -205,17 +206,17 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1617553,ZIP,"ZIPRECRUITER, INC.",7370,IT consulting & application services,Accelerated filer,False
 1619227,,"Cloudweb, Inc.",7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 1619954,,"Inovalon Holdings, Inc.",7374,Data processing & managed services,Large accelerated filer,False
-1621672,SLE,"Super League Enterprise, Inc.",7373,Systems integration,Non-accelerated filer<br>Smaller reporting company,False
+1621672,SLE,"Superplanet, Inc.",7373,Systems integration,Non-accelerated filer<br>Smaller reporting company,False
 1621697,,NATURAL HEALTH FARM HOLDINGS INC,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1622231,,BOATIM INC.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1622822,,"Propel Media, Inc.",7374,Data processing & managed services,Smaller reporting company,False
-1625278,NRDS,"NERDWALLET, INC.",7374,Data processing & managed services,Accelerated filer<br>Emerging growth company,False
+1625278,NRDS,"NERDWALLET, INC.",7374,Data processing & managed services,<br>Emerging growth company,False
 1625376,,FUTURE INTERNATIONAL GROUP CORP.,7373,Systems integration,Non-accelerated filer<br>Smaller reporting company,False
 1627475,UPWK,"UPWORK, INC",7374,Data processing & managed services,Large accelerated filer,False
 1627611,,12 Retech Corp,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 1628104,,"XSport Global, Inc.",7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 1630212,CHGA,Change Agents Corporation.,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
-1633369,CAST,"FreeCast, Inc.",7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
+1633369,CAST,"FreeCast, Inc.",7374,Data processing & managed services,<br>Emerging growth company,False
 1635327,FLUT,Flutter Entertainment plc,7370,IT consulting & application services,Large accelerated filer,False
 1635748,,"Zoompass Holdings, Inc.",7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company,False
 1635965,,4M Carbon Fiber Corp.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
@@ -242,7 +243,7 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1667489,,Liberated Syndication Inc.,7374,Data processing & managed services,<br>Emerging growth company,False
 1668082,,BYLOG GROUP CORP.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company,False
 1671933,TTD,"Trade Desk, Inc.",7370,IT consulting & application services,Large accelerated filer,False
-1673743,HNGE,"Hinge Health, Inc.",7374,Data processing & managed services,<br>Emerging growth company,False
+1673743,HNGE,"Hinge Health, Inc.",7374,Data processing & managed services,Non-accelerated filer<br>Emerging growth company,False
 1674227,WORX,SCWorx Corp.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company,False
 1674440,YYAI,AIRWA INC.,7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 1679379,,"NYIAX, INC.",7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
@@ -311,13 +312,13 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1800227,PPLI,People Inc,7370,IT consulting & application services,Large accelerated filer,False
 1800347,,"E2open Parent Holdings, Inc.",7374,Data processing & managed services,Large accelerated filer,False
 1800392,MLGO,MicroAlgo Inc.,7371,IT consulting & application services,Non-accelerated filer<br>Emerging growth company,False
-1801602,SBIG,"SBIG Holdings, Inc.",7371,IT consulting & application services,<br>Emerging growth company,False
+1801602,SBIG,"SBIG Holdings, Inc.",7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1801661,FIRY,Firy Inc.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company,False
-1802450,MSPR,"MSP Recovery, Inc.",7374,Data processing & managed services,<br>Emerging growth company,False
+1802450,,"MSP Recovery, Inc.",7374,Data processing & managed services,<br>Emerging growth company,False
 1805833,SST,"System1, Inc.",7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 1809519,GDRX,"GoodRx Holdings, Inc.",7374,Data processing & managed services,Accelerated filer,False
 1810019,RXT,"Rackspace Technology, Inc.",7370,IT consulting & application services,Accelerated filer<br>Smaller reporting company,False
-1811999,FMHS,"FARMHOUSE, INC. /NV",7370,IT consulting & application services,<br>Emerging growth company,False
+1811999,FMHS,"FARMHOUSE, INC. /NV",7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
 1815632,TGCB,"Tego Cyber, Inc.",7370,IT consulting & application services,<br>Emerging growth company,False
 1819928,DV,"DoubleVerify Holdings, Inc.",7370,IT consulting & application services,Large accelerated filer,False
 1820144,GRND,Grindr Inc.,7370,IT consulting & application services,Large accelerated filer,False
@@ -332,7 +333,7 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1829280,,Forian Inc.,7374,Data processing & managed services,<br>Emerging growth company,False
 1829864,TASK,"TaskUs, Inc.",7374,Data processing & managed services,Accelerated filer<br>Emerging growth company,False
 1830043,BMBL,Bumble Inc.,7370,IT consulting & application services,Accelerated filer,False
-1830081,RUM,RUM Group Inc.,7370,IT consulting & application services,<br>Emerging growth company,False
+1830081,RUM,RUM Group Inc.,7370,IT consulting & application services,Non-accelerated filer<br>Emerging growth company,False
 1833908,,"Alfi, Inc.",7370,IT consulting & application services,<br>Emerging growth company,False
 1837014,SMRT,"SmartRent, Inc.",7373,Systems integration,Accelerated filer<br>Emerging growth company,False
 1837686,,"Vimeo, Inc.",7370,IT consulting & application services,Large accelerated filer,False
@@ -340,7 +341,7 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1838359,RGTI,"Rigetti Computing, Inc.",7371,IT consulting & application services,<br>Emerging growth company,False
 1838672,,"AdTheorent Holding Company, Inc.",7370,IT consulting & application services,<br>Emerging growth company,False
 1839285,HCTI,"Healthcare Triangle, Inc.",7373,Systems integration,<br>Emerging growth company,False
-1840317,VEEA,VEEA INC.,7373,Systems integration,<br>Emerging growth company,False
+1840317,VEEA,VEEA INC.,7373,Systems integration,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1840502,TBLA,Taboola.com Ltd.,7370,IT consulting & application services,Accelerated filer,False
 1841209,HOLO,MicroCloud Hologram Inc.,7370,IT consulting & application services,Non-accelerated filer<br>Emerging growth company,False
 1842563,,"Go Go Buyers, Inc.",7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
@@ -352,7 +353,7 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1853138,KDK,"Kodiak AI, Inc.",7373,Systems integration,Accelerated filer<br>Emerging growth company,False
 1853825,DTCX,"Datacentrex, Inc.",7374,Data processing & managed services,<br>Emerging growth company,False
 1854445,BTLN,"Brightline Interactive, Inc./NV",7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company,False
-1855747,BLND,"Blend Labs, Inc.",7370,IT consulting & application services,<br>Emerging growth company,False
+1855747,BLND,"Blend Labs, Inc.",7370,IT consulting & application services,Accelerated filer<br>Emerging growth company,False
 1859310,,Minority Equality Opportunities Acquisition Inc.,7374,Data processing & managed services,<br>Emerging growth company,False
 1860173,,Privacy & Value Inc.,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1864448,,Wejo Group Ltd,7374,Data processing & managed services,<br>Emerging growth company,False
@@ -362,12 +363,12 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1867956,,Linktory Inc.,7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1868419,CYCU,"Cycurion, Inc.",7371,IT consulting & application services,<br>Emerging growth company,False
 1873722,BBLR,Bubblr Inc.,7370,IT consulting & application services,<br>Emerging growth company,False
-1874097,CYN,Cyngn Inc.,7371,IT consulting & application services,<br>Emerging growth company,False
+1874097,CYN,Cyngn Inc.,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1875493,,CSLM ACQUISITION CORP.,7373,Systems integration,<br>Emerging growth company,False
 1879001,,Verses AI Inc.,7370,IT consulting & application services,<br>Emerging growth company,False
 1880431,,Vocodia Holdings Corp,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1884164,KWIK,"KwikClick, Inc.",7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company,False
-1892322,HTCR,"HeartCore Enterprises, Inc.",7374,Data processing & managed services,<br>Emerging growth company,False
+1892322,HTCR,"HeartCore Enterprises, Inc.",7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1895939,,TANICO Inc.,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1897982,,"Aspen Technology, Inc.",7371,IT consulting & application services,Large accelerated filer,False
 1898474,,"Signing Day Sports, Inc.",7374,Data processing & managed services,<br>Emerging growth company,False
@@ -376,13 +377,13 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1911500,,CATTHIS HOLDINGS CORP,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1911545,GITS,"Global Interactive Technologies, Inc.",7370,IT consulting & application services,<br>Emerging growth company,False
 1912954,,WidFit Inc.,7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
-1933359,NTCS,Natics Corp.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
-1940177,PODC,"PodcastOne, Inc.",7370,IT consulting & application services,<br>Emerging growth company,False
+1933359,NTCS,Natics Corp.,7374,Data processing & managed services,<br>Emerging growth company,False
+1940177,PODC,"PodcastOne, Inc.",7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1973047,,MARKY CORP.,7370,IT consulting & application services,<br>Emerging growth company,False
 1976923,YQAI,"YOUNEEQAI TECHNICAL SERVICES, INC.",7371,IT consulting & application services,,False
 1977837,USDW,MADE IN USA INC.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
-1983736,GOAI,Eva Live Inc,7370,IT consulting & application services,<br>Emerging growth company,False
-1985554,ADVI,ALPHA DIGITAL VOLTZ INC.,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
+1983736,GOAI,Eva Live Inc,7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
+1985554,ADVI,ALPHA DIGITAL VOLTZ INC.,7371,IT consulting & application services,<br>Emerging growth company,False
 1989788,GAFC,Guru App Factory Corp,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 1990354,WAY,Waystar Holding Corp.,7373,Systems integration,Large accelerated filer,False
 1994373,HNIT,Huineng Technology Corp,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
@@ -391,16 +392,16 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 1999261,TEGO,"TEG OVERSEAS, INC.",7374,Data processing & managed services,<br>Emerging growth company,False
 2000762,,GMTech Inc.,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 2006291,,Churchill Capital Corp IX/Cayman,7373,Systems integration,<br>Emerging growth company,False
-2007825,INFQ,"Infleqtion, Inc.",7374,Data processing & managed services,<br>Emerging growth company,False
+2007825,INFQ,"Infleqtion, Inc.",7374,Data processing & managed services,Non-accelerated filer<br>Emerging growth company,False
 2010653,FVN,Future Vision II Acquisition Corp.,7373,Systems integration,<br>Emerging growth company,False
 2010982,PVIT,Palisades Venture Inc.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 2020919,DSFT,DeltaSoft Corp,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
-2026767,ALIS,Calisa Acquisition Corp,7374,Data processing & managed services,<br>Emerging growth company,False
+2026767,ALIS,Calisa Acquisition Corp,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 2028707,MRLN,"Merlin, Inc.",7373,Systems integration,<br>Emerging growth company,False
 2029303,THTG,Tech Tonic Group Corp.,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 2033383,FUSE,Fusemachines Inc.,7373,Systems integration,<br>Emerging growth company,False
 2033770,DAIC,"CID Holdco, Inc.",7373,Systems integration,<br>Emerging growth company,False
-2038564,,Alphega Innovations Corp,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
+2038564,,Alphega Innovations Corp,7374,Data processing & managed services,<br>Emerging growth company,False
 2053927,WTG,Wintergreen Acquisition Corp.,7370,IT consulting & application services,<br>Emerging growth company,False
 2054696,NIQ,NIQ Global Intelligence plc,7370,IT consulting & application services,Non-accelerated filer,False
 2057381,RADC,Readvantage Corp.,7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
@@ -408,6 +409,6 @@ cik,ticker,name,sic,segment,filer_category,added_by_name
 2069785,GLOO,"Gloo Holdings, Inc.",7374,Data processing & managed services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 2070845,SUNI,SUN,7373,Systems integration,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 2076765,ELVX,Elventix Technology Corp,7374,Data processing & managed services,<br>Emerging growth company,False
-2077033,MMTX,Miluna Acquisition Corp,7371,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
+2077033,MMTX,Miluna Acquisition Corp,7371,IT consulting & application services,<br>Emerging growth company,False
 2088221,SLTC,Siltrium Tech Corp,7370,IT consulting & application services,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company,False
 2088805,IPXG,Inflection Point Acquisition Corp. VII,7373,Systems integration,<br>Emerging growth company,False

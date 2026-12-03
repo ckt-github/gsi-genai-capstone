@@ -1,14 +1,14 @@
 Database: gsi_capstone.sqlite
-Rows per table: firms 216; panel 3,764; panel_extension 4,000; financials_quarterly 12,112; ai_scores 7,896; india_financials_quarterly 495; scorecard 97
-v_rq3_rows by split (before feature completeness): [('test', 437), ('train', 2423), ('validation', 459)]
+Rows per table: firms 217; panel 3,787; panel_extension 4,027; financials_quarterly 12,323; ai_scores 8,084; india_financials_quarterly 495; scorecard 100
+v_rq3_rows by split (before feature completeness): [('test', 439), ('train', 2443), ('validation', 460)]
 
-Scorecard: frozen random forest (trained 2019-2023, threshold 0.31 fixed on 2024), scoring 2026Q2 features for the next quarter
-firms scored 97; bands: Low 58; High 32; Elevated 7
-flagged (score >= 0.31): 39 of 97 (40.2%)
+Scorecard: frozen random forest (trained 2019-2023, threshold 0.40 fixed on 2024), scoring 2026Q2 features for the next quarter
+firms scored 100; bands: Low 65; High 33; Elevated 2
+flagged (score >= 0.40): 35 of 100 (35.0%)
 Named GSIs in the scorecard:
 ticker                                name  risk_score risk_band
-   DXC                   DXC Technology Co       0.930      High
-   ACN                       Accenture plc       0.167       Low
-  EPAM                  EPAM Systems, Inc.       0.144       Low
+   DXC                   DXC Technology Co       0.932      High
+   ACN                       Accenture plc       0.173       Low
+  EPAM                  EPAM Systems, Inc.       0.152       Low
   CTSH COGNIZANT TECHNOLOGY SOLUTIONS CORP       0.142       Low
-  IBEX                            IBEX Ltd       0.112       Low
+  IBEX                            IBEX Ltd       0.092       Low

@@ -2,8 +2,8 @@ MARKET  PERIOD
 India   post           170
         pre            168
         transition      10
-US      post          1466
-        pre           1817
-        transition     133
+US      post          1473
+        pre           1832
+        transition     134
 dtype: int64
-216 firms, 3,764 firm-quarters
+217 firms, 3,787 firm-quarters

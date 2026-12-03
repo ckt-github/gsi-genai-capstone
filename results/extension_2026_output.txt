@@ -1,26 +1,26 @@
-2026 extension (robustness check), built 02 Nov 2026. Main 2019-2025 results are in results/analysis_output.txt and are not affected.
+2026 extension (robustness check), built 03 Dec 2026. Main 2019-2025 results are in results/analysis_output.txt and are not affected.
 
 Which 2026 quarters are in (rule: >= 60 days old and >= 90% of 2025Q4 firms reported)
 market quarter  days_since_end  firms_reported  base_firms  coverage  included
- India  2026Q1             216              15          15     1.000      True
- India  2026Q2             125              15          15     1.000      True
- India  2026Q3              33              13          15     0.867     False
-    US  2026Q1             216             103         107     0.963      True
-    US  2026Q2             125              97         107     0.907      True
-    US  2026Q3              33              20         107     0.187     False
+ India  2026Q1             247              15          15     1.000      True
+ India  2026Q2             156              15          15     1.000      True
+ India  2026Q3              64              13          15     0.867     False
+    US  2026Q1             247             104         108     0.963      True
+    US  2026Q2             156             100         108     0.926      True
+    US  2026Q3              64              94         108     0.870     False
 
 RQ1 extension: year-over-year revenue growth (%) by period
 Note: a few very fast-growing small firms pull the mean up; read the median and trimmed mean too.
 
 [US]
                       n   mean  median  trimmed_mean_5pct
-2023                537   9.71    5.60               6.38
-2024                479   6.93    4.99               4.64
-2025                450  14.86    7.05              10.42
-2026                206  16.31    6.33               9.49
-pre-GenAI 2019-22  1817  20.34   11.12              15.78
-  2026 vs pre-GenAI:                   mean diff=-4.03 pp (Welch p=0.2348, d=-0.086); median 6.33 vs 11.12 (Mann-Whitney p=0.0029)
-  2026 vs same quarters of 2025 (2025Q1, 2025Q2): mean diff=+4.00 pp (Welch p=0.2926, d=0.103); median 6.33 vs 7.01 (Mann-Whitney p=0.8665)
+2023                541   9.52    5.55               6.25
+2024                480   6.97    5.02               4.71
+2025                452  15.20    7.07              10.56
+2026                210  15.99    6.33               9.31
+pre-GenAI 2019-22  1832  20.03   10.90              15.55
+  2026 vs pre-GenAI:                   mean diff=-4.04 pp (Welch p=0.2302, d=-0.086); median 6.33 vs 10.90 (Mann-Whitney p=0.0026)
+  2026 vs same quarters of 2025 (2025Q1, 2025Q2): mean diff=+3.69 pp (Welch p=0.3298, d=0.095); median 6.33 vs 7.01 (Mann-Whitney p=0.9335)
 
 [India]
                      n   mean  median  trimmed_mean_5pct
@@ -32,12 +32,12 @@ pre-GenAI 2019-22  168  15.94   15.72              15.29
   2026 vs pre-GenAI:                   mean diff=-2.92 pp (Welch p=0.2016, d=-0.213); median 12.50 vs 15.72 (Mann-Whitney p=0.2124)
   2026 vs same quarters of 2025 (2025Q1, 2025Q2): mean diff=+1.65 pp (Welch p=0.5878, d=0.141); median 12.50 vs 8.04 (Mann-Whitney p=0.2458)
 
-RQ3 frozen model: trained 2019-2023 (n=2274), tuned on 2024 (n=443); 2025 test n=421; 2026 rows with a known outcome n=94
-  2026 decline rate = 0.245 (2025 test: 0.268)
-  logit         2025 test: AUC=0.858 acc=0.798 prec=0.591 rec=0.805 F1=0.682 Brier=0.174 thr=0.53
-                2026 new : AUC=0.897 acc=0.830 prec=0.621 rec=0.783 F1=0.692 Brier=0.171 thr=0.53
-  random_forest 2025 test: AUC=0.893 acc=0.758 prec=0.528 rec=0.903 F1=0.667 Brier=0.129 thr=0.31
-                2026 new : AUC=0.922 acc=0.809 prec=0.568 rec=0.913 F1=0.700 Brier=0.111 thr=0.31
-  xgboost       2025 test: AUC=0.877 acc=0.800 prec=0.592 rec=0.823 F1=0.689 Brier=0.120 thr=0.23
-                2026 new : AUC=0.898 acc=0.830 prec=0.606 rec=0.870 F1=0.714 Brier=0.121 thr=0.23
+RQ3 frozen model: trained 2019-2023 (n=2294), tuned on 2024 (n=444); 2025 test n=423; 2026 rows with a known outcome n=97
+  2026 decline rate = 0.237 (2025 test: 0.274)
+  logit         2025 test: AUC=0.844 acc=0.790 prec=0.585 rec=0.802 F1=0.676 Brier=0.178 thr=0.52
+                2026 new : AUC=0.880 acc=0.804 prec=0.562 rec=0.783 F1=0.655 Brier=0.182 thr=0.52
+  random_forest 2025 test: AUC=0.892 acc=0.801 prec=0.598 rec=0.845 F1=0.700 Brier=0.129 thr=0.40
+                2026 new : AUC=0.901 acc=0.835 prec=0.600 rec=0.913 F1=0.724 Brier=0.122 thr=0.40
+  xgboost       2025 test: AUC=0.873 acc=0.783 prec=0.570 rec=0.845 F1=0.681 Brier=0.126 thr=0.23
+                2026 new : AUC=0.885 acc=0.825 prec=0.583 rec=0.913 F1=0.712 Brier=0.132 thr=0.23
 

@@ -1,9 +1,9 @@
-Panel: 3,764 firm-quarters (3,416 US, 348 India); 216 firms
+Panel: 3,787 firm-quarters (3,439 US, 348 India); 217 firms
 
-RQ1 [US] primary: growth ~ POST_GENAI, firm-clustered SEs: N=3283 firms=201 b=-9.95 pp SE=2.87 95% CI -15.58 to -4.33 p=0.0005
-RQ1 [US] firm-level paired: firms=136 mean change=-22.47 pp median change=-13.03 pp t=-5.18 p=0.0000 dz=-0.445  Wilcoxon p=0.0000
+RQ1 [US] primary: growth ~ POST_GENAI, firm-clustered SEs: N=3305 firms=202 b=-9.60 pp SE=2.90 95% CI -15.28 to -3.92 p=0.0009
+RQ1 [US] firm-level paired: firms=137 mean change=-22.06 pp median change=-12.81 pp t=-5.05 p=0.0000 dz=-0.432  Wilcoxon p=0.0000
 RQ1 [India] firm-level paired: firms=15 mean change=-5.41 pp median change=-4.10 pp t=-2.32 p=0.0358 dz=-0.600  Wilcoxon p=0.0479
-RQ1 [US descriptive] n_pre=1817 n_post=1466 mean_pre=20.34 mean_post=10.38 diff=-9.95 pp  Welch t=-6.82 p=0.0000 d=-0.234
+RQ1 [US descriptive] n_pre=1832 n_post=1473 mean_pre=20.03 mean_post=10.43 diff=-9.60 pp  Welch t=-6.52 p=0.0000 d=-0.223
      Mann-Whitney p = 0.0000
 RQ1 [India descriptive] n_pre=168 n_post=170 mean_pre=15.94 mean_post=11.34 diff=-4.60 pp  Welch t=-3.00 p=0.0029 d=-0.327
      Mann-Whitney p = 0.0000
@@ -11,55 +11,55 @@ RQ1 robustness: growth ~ POST x MARKET (firm-clustered SEs)
 ==================================================================================================================
                                                      coef    std err          z      P>|z|      [0.025      0.975]
 ------------------------------------------------------------------------------------------------------------------
-Intercept                                         20.3376      2.067      9.840      0.000      16.287      24.388
-C(MARKET, Treatment('US'))[T.India]               -4.3949      2.847     -1.543      0.123      -9.976       1.186
-POST_GENAI                                        -9.9543      2.871     -3.467      0.001     -15.582      -4.327
-POST_GENAI:C(MARKET, Treatment('US'))[T.India]     5.3525      3.387      1.580      0.114      -1.285      11.990
+Intercept                                         20.0338      2.079      9.638      0.000      15.960      24.108
+C(MARKET, Treatment('US'))[T.India]               -4.0911      2.856     -1.432      0.152      -9.689       1.507
+POST_GENAI                                        -9.6030      2.899     -3.312      0.001     -15.285      -3.921
+POST_GENAI:C(MARKET, Treatment('US'))[T.India]     5.0012      3.410      1.467      0.143      -1.683      11.685
 ==================================================================================================================
 
-RQ2 primary  N = 1400  firms = 151
+RQ2 primary  N = 1407  firms = 152
 ======================================================================================================================
                                                          coef    std err          z      P>|z|      [0.025      0.975]
 ----------------------------------------------------------------------------------------------------------------------
-Intercept                                             -1.9693     11.670     -0.169      0.866     -24.843      20.904
-C(SEGMENT)[T.IT consulting & application services]    -1.9752      1.748     -1.130      0.259      -5.402       1.451
-C(SEGMENT)[T.Systems integration]                     -1.3998      2.022     -0.692      0.489      -5.364       2.564
-AI_INTENSITY                                           0.3324      0.142      2.341      0.019       0.054       0.611
-LOG_REVENUE                                            0.3001      0.550      0.545      0.586      -0.779       1.379
-OP_MARGIN                                              0.0078      0.037      0.210      0.834      -0.065       0.080
-REV_GROWTH_LAG1                                        0.6787      0.053     12.694      0.000       0.574       0.783
-IS_10K                                                -1.5750      1.469     -1.072      0.284      -4.454       1.304
+Intercept                                             -3.5968     12.418     -0.290      0.772     -27.936      20.742
+C(SEGMENT)[T.IT consulting & application services]    -1.9523      1.842     -1.060      0.289      -5.563       1.659
+C(SEGMENT)[T.Systems integration]                     -1.8077      2.177     -0.830      0.406      -6.075       2.459
+AI_INTENSITY                                           0.2985      0.156      1.915      0.056      -0.007       0.604
+LOG_REVENUE                                            0.4183      0.591      0.707      0.479      -0.741       1.577
+OP_MARGIN                                              0.0076      0.039      0.192      0.848      -0.070       0.085
+REV_GROWTH_LAG1                                        0.6483      0.060     10.851      0.000       0.531       0.765
+IS_10K                                                -1.7228      1.587     -1.086      0.278      -4.833       1.387
 ======================================================================================================================
-     R2=0.474 adjR2=0.471 RMSE=25.69 MAE=11.83
-RQ2 + quarter fixed effects: N=1400 b=0.247 SE=0.145 p=0.0876
-RQ2 + SGA_RATIO (firms reporting SG&A, 52 firms): N=451 b=0.595 SE=0.268 p=0.0263
-RQ2 four-quarter average AI score: N=1394 b=0.417 SE=0.163 p=0.0105
+     R2=0.432 adjR2=0.429 RMSE=27.28 MAE=12.51
+RQ2 + quarter fixed effects: N=1407 b=0.208 SE=0.161 p=0.1964
+RQ2 + SGA_RATIO (firms reporting SG&A, 52 firms): N=452 b=0.633 SE=0.268 p=0.0184
+RQ2 four-quarter average AI score: N=1401 b=0.409 SE=0.177 p=0.0208
 
-RQ3  train=2274 valid=443 test=421  decline rate=0.296
-     test 2025: firms=114 declines=113 non-declines=308
-RQ3  persistence baseline AUC=0.793  prevalence-only Brier=0.197
-RQ3  logit         AUC=0.858 acc=0.798 prec=0.591 rec=0.805 F1=0.682 Brier=0.174 thr=0.53
-     DeLong 95% CI 0.819 to 0.898; firm-bootstrap 95% CI 0.811 to 0.899; vs persistence baseline: diff=0.065 z=3.34 p=0.0008
-RQ3  random_forest AUC=0.893 acc=0.758 prec=0.528 rec=0.903 F1=0.667 Brier=0.129 thr=0.31
-     DeLong 95% CI 0.860 to 0.925; firm-bootstrap 95% CI 0.854 to 0.925; vs persistence baseline: diff=0.100 z=6.10 p=0.0000
-RQ3  xgboost       AUC=0.877 acc=0.800 prec=0.592 rec=0.823 F1=0.689 Brier=0.120 thr=0.23
-     DeLong 95% CI 0.838 to 0.915; firm-bootstrap 95% CI 0.833 to 0.913; vs persistence baseline: diff=0.084 z=4.82 p=0.0000
+RQ3  train=2294 valid=444 test=423  decline rate=0.299
+     test 2025: firms=115 declines=116 non-declines=307
+RQ3  persistence baseline AUC=0.792  prevalence-only Brier=0.199
+RQ3  logit         AUC=0.844 acc=0.790 prec=0.585 rec=0.802 F1=0.676 Brier=0.178 thr=0.52
+     DeLong 95% CI 0.801 to 0.887; firm-bootstrap 95% CI 0.798 to 0.887; vs persistence baseline: diff=0.052 z=2.59 p=0.0096
+RQ3  random_forest AUC=0.892 acc=0.801 prec=0.598 rec=0.845 F1=0.700 Brier=0.129 thr=0.40
+     DeLong 95% CI 0.861 to 0.924; firm-bootstrap 95% CI 0.855 to 0.925; vs persistence baseline: diff=0.100 z=6.23 p=0.0000
+RQ3  xgboost       AUC=0.873 acc=0.783 prec=0.570 rec=0.845 F1=0.681 Brier=0.126 thr=0.23
+     DeLong 95% CI 0.836 to 0.910; firm-bootstrap 95% CI 0.832 to 0.909; vs persistence baseline: diff=0.081 z=4.81 p=0.0000
 
 RQ4 contingency table (descriptive)
  DECLINE_Q                               0    1
 SEGMENT                                       
 Data processing & managed services    321  153
-IT consulting & application services  431  215
+IT consulting & application services  434  219
 Systems integration                   220  126
-     Pearson chi2=1.62 df=2 p=0.4445 Cramer's V=0.033  min expected=116.6 (treats firm-quarters as independent; descriptive only)
+     Pearson chi2=1.57 df=2 p=0.4564 Cramer's V=0.033  min expected=117.0 (treats firm-quarters as independent; descriptive only)
      standardized residuals
  DECLINE_Q                                    0         1
 SEGMENT                                                 
-Data processing & managed services    0.379315 -0.532071
-IT consulting & application services  0.129664 -0.181881
-Systems integration                  -0.621139  0.871282
-RQ4 primary: GEE logistic, firms=157 firm-quarters=1466, working correlation=0.373; Wald chi2=0.90 df=2 p=0.6369
-     odds ratios vs Data processing & managed services: IT consulting & application services 1.10; Systems integration 1.33
-     design-effect-adjusted chi2 = 1.62 / 4.11 = 0.39, p=0.8210
-     firm-level decline share by segment (Kruskal-Wallis on 157 firms): H=2.11 p=0.3478; medians: Data processing & managed services 0.21; IT consulting & application services 0.33; Systems integration 0.46
+Data processing & managed services    0.409450 -0.572912
+IT consulting & application services  0.085130 -0.119116
+Systems integration                  -0.596188  0.834201
+RQ4 primary: GEE logistic, firms=158 firm-quarters=1473, working correlation=0.370; Wald chi2=0.89 df=2 p=0.6424
+     odds ratios vs Data processing & managed services: IT consulting & application services 1.11; Systems integration 1.33
+     design-effect-adjusted chi2 = 1.57 / 4.08 = 0.38, p=0.8252
+     firm-level decline share by segment (Kruskal-Wallis on 158 firms): H=2.09 p=0.3517; medians: Data processing & managed services 0.21; IT consulting & application services 0.33; Systems integration 0.46
 
